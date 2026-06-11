@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Site Completo</title>
+    
+    <!-- CSS Unificado -->
+    <style>
+        /* Configurações Globais */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            transition: background 0.3s, color 0.3s;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: #f4f7f6;
+            color: #333;
+        }
+
+        /* Modo Escuro */
+        body.dark-mode {
+            background-color: #1a1a1a;
+            color: #f4f7f6;
+        }
+
+        body.dark-mode header, 
+        body.dark-mode footer,
+        body.dark-mode .card {
+            background-color: #2d2d2d;
+            color: #fff;
+        }
+
+        /* Cabeçalho */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 10%;
+            background-color: #fff;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .logo span {
+            color: #007bff;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin: 0 15px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: inherit;
+            font-weight: 500;
+        }
+
+        nav ul li a:hover {
+            color: #007bff;
+        }
+
+        #theme-toggle {
+            padding: 8px 15px;
+            cursor: pointer;
+            border-radius: 5px;
+            border: 1px solid #007bff;
+            background: transparent;
+            color: #007bff;
+        }
+
+        #theme-toggle:hover {
+            background: #007bff;
+            color: #fff;
+        }
+
+        /* Seção Hero */
+        .hero {
+            height: 60vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: linear-gradient(135deg, #007bff, #00c6ff);
+            color: white;
+            padding: 0 20px;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 20px;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            padding: 12px 30px;
+            background-color: #fff;
+            color: #007bff;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 25px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        .btn:hover {
+            background-color: #e6e6e6;
+        }
+
+        /* Serviços */
+        .services {
+            padding: 60px 10%;
+            text-align: center;
+        }
+
+        .services h2 {
+            margin-bottom: 40px;
+        }
+
+        .card-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+
+        .card h3 {
+            margin-bottom: 15px;
+            color: #007bff;
+        }
+
+        /* Contato */
+        .contact {
+            padding: 60px 10%;
+            background-color: rgba(0, 123, 255, 0.05);
+            text-align: center;
+        }
+
+        .contact h2 {
+            margin-bottom: 30px;
+        }
+
+        #form-contato {
+            max-width: 500px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        #form-contato input, 
+        #form-contato textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            outline: none;
+        }
+
+        #form-contato button {
+            padding: 12px;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: bold;
+        }
+
+        #form-contato button:hover {
+            background-color: #0056b3;
+        }
+
+        /* Rodapé */
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #fff;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Menu de Navegação -->
+    <header>
+        <div class="logo">Meu<span>Site</span></div>
+        <nav>
+            <ul>
+                <li><a href="#home">Início</a></li>
+                <li><a href="#servicos">Serviços</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+        <button id="theme-toggle">Alternar Tema</button>
+    </header>
+
+    <!-- Seção Principal -->
+    <section id="home" class="hero">
+        <h1>Bem-vindo ao Futuro Digital</h1>
+        <p>Criando experiências incríveis com código limpo e design moderno.</p>
+        <a href="#contato" class="btn">Fale Conosco</a>
+    </section>
+
+    <!-- Seção de Serviços -->
+    <section id="servicos" class="services">
+        <h2>Nossos Serviços</h2>
+        <div class="card-container">
+            <div class="card">
+                <h3>Design Web</h3>
+                <p>Interfaces modernas, bonitas e totalmente adaptáveis para celulares.</p>
+            </div>
+            <div class="card">
+                <h3>Sistemas Web</h3>
+                <p>Aplicações robustas e rápidas utilizando JavaScript dinâmico.</p>
+            </div>
+            <div class="card">
+                <h3>Otimização SEO</h3>
+                <p>Coloque sua empresa no topo dos resultados de busca do Google.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Contato -->
+    <section id="contato" class="contact">
+        <h2>Entre em Contato</h2>
+        <form id="form-contato">
+            <input type="text" id="nome" placeholder="Seu Nome" required>
+            <input type="email" id="email" placeholder="Seu E-mail" required>
+            <textarea id="mensagem" placeholder="Sua Mensagem" rows="5" required></textarea>
+            <button type="submit">Enviar Mensagem</button>
+        </form>
+    </section>
+
+    <!-- Rodapé -->
+    <footer>
+        <p>&copy; 2026 Meu Site. Todos os direitos reservados.</p>
+    </footer>
+
+    <!-- JavaScript Unificado -->
+    <script>
+        const themeToggleBtn = document.getElementById('theme-toggle');
+        const contactForm = document.getElementById('form-contato');
+
+        // Alternar Tema (Modo Escuro / Claro)
+        themeToggleBtn.addEventListener('click', () => {
+            document.body.classList.toggle('dark-mode');
+            if (document.body.classList.contains('dark-mode')) {
+                themeToggleBtn.textContent = 'Modo Claro';
+            } else {
+                themeToggleBtn.textContent = 'Alternar Tema';
+            }
+        });
+
+        // Validação do Formulário
+        contactForm.addEventListener('submit', (event) => {
+            event.preventDefault();
+            const nome = document.getElementById('nome').value;
+            alert(`Obrigado pelo contato, ${nome}! Sua mensagem foi simulada com sucesso.`);
+            contactForm.reset();
+        });
+    </script>
+</body>
+</html>
